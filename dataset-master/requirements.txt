@@ -1,0 +1,7 @@
+torch
+torchvision
+gradio
+pillow
+opencv-python
+requests
+numpy
